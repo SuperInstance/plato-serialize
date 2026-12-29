@@ -7,6 +7,10 @@ description = "Efficient binary serialization for PLATO tiles optimized for low-
 repository = "https://github.com/SuperInstance/plato-serialize"
 homepage = "https://github.com/SuperInstance/plato-serialize"
 
+documentation = "https://docs.rs/plato-serialize"
+readme = "README.md"
+keywords = ["plato", "serialize", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
